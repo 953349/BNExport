@@ -731,7 +731,7 @@
     // 获取当前选中的目录
     function getSelectedDirectory() {
         // 同时支持根目录和子目录的选择器
-        const selectedDirs = document.querySelectorAll('.im-pan-table__body-row.selected, .im-pan-list__item.selected');
+        const selectedDirs = document.querySelectorAll('.im-pan-table__body-row.selected, .mouse-choose-item.selected');
         if (selectedDirs.length !== 1) return null;
         
         const selectedDir = selectedDirs[0];
